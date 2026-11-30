@@ -138,11 +138,11 @@ His work has appeared at CVPR, ICCV, ECCV, NeurIPS, ICLR, AAAI, and T-PAMI. Sele
     <p class="text-muted small">OpenAI</p>
   </div>
   <div class="col-6 col-md-4 text-center person-card">
-    <a href="https://claude.com/">
-      <img src="{{ '/assets/img/collaborators/claude.svg' | relative_url }}" class="profile-avatar profile-avatar--logo" width="120" height="120" loading="lazy" decoding="async" alt="Claude">
+    <a href="https://gemini.google.com/">
+      <img src="{{ '/assets/img/collaborators/gemini.png' | relative_url }}" class="profile-avatar profile-avatar--logo" width="120" height="120" loading="lazy" decoding="async" alt="Google Gemini">
     </a>
-    <h6 class="mb-0"><a href="https://claude.com/">Claude</a></h6>
-    <p class="text-muted small">Anthropic</p>
+    <h6 class="mb-0"><a href="https://gemini.google.com/">Google Gemini</a></h6>
+    <p class="text-muted small">Google</p>
   </div>
   <div class="col-6 col-md-4 text-center person-card">
     <a href="https://www.kimi.com/">
